@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CreditRadar Pro — 免费额度雷达 | 别让额度过期，别让试用扣费</title>
+<meta name="description" content="每天精选可领的 AI / 云服务免费额度与试用，记录你的额度、试用和订阅，到期与扣费前邮件提醒。">
+<style>
+:root{--bg:#0b1020;--card:#141b33;--line:#263056;--text:#eef1ff;--muted:#a7b0d6;--accent:#5eead4;--accent2:#818cf8;--warn:#fbbf24}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:radial-gradient(1000px 500px at 80% -10%,#24306b 0,transparent 60%),var(--bg);color:var(--text);line-height:1.65}
+.wrap{max-width:1040px;margin:0 auto;padding:28px 20px 70px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:6px 0 34px}
+.logo{font-weight:800;font-size:20px}.logo span{color:var(--accent)}
+.badge{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:4px 12px;color:var(--muted);font-size:13px}
+h1{font-size:clamp(32px,6vw,56px);line-height:1.15;margin:18px 0 14px}
+h1 em{font-style:normal;color:var(--accent)}
+.sub{font-size:18px;color:var(--muted);max-width:720px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 10px}
+.btn{display:inline-block;background:var(--accent);color:#06251f;font-weight:700;border:0;border-radius:12px;padding:13px 22px;font-size:16px;cursor:pointer;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:34px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card h3{margin:0 0 8px;font-size:18px}.card p{color:var(--muted);margin:0}
+.tag{display:inline-block;font-size:12px;color:#06251f;background:var(--accent);border-radius:6px;padding:2px 8px;font-weight:700;margin-bottom:10px}
+.tag.warn{background:var(--warn);color:#3a2a00}
+.meta{font-size:13px;color:var(--muted);margin-top:12px}
+a{color:var(--accent)}
+section{margin-top:54px}h2{font-size:28px;margin:0 0 16px}
+.price{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.amount{font-size:38px;font-weight:800}.amount small{font-size:15px;color:var(--muted);font-weight:400}
+ul{padding-left:20px;color:var(--muted)}li{margin:6px 0}
+.hot{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
+form.card{display:grid;gap:12px}
+input[type=email],input[type=date],input[type=text]{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--line);background:#0d1430;color:var(--text);font-size:16px}
+label{color:var(--muted);font-size:14px}
+.check{display:flex;gap:10px;align-items:flex-start;color:var(--text)}
+.note{font-size:13px;color:var(--muted)}
+footer{margin-top:60px;border-top:1px solid var(--line);padding-top:20px;color:var(--muted);font-size:13px}
+.result{font-weight:700;color:var(--accent);min-height:1.6em}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><div class="logo">Credit<span>Radar</span> Pro</div><span class="badge">7 天验证期 · 早鸟开放中</span></nav>
+
+<span class="badge">给独立开发者和 AI 工具重度用户</span>
+<h1>别让免费额度过期，<br>别让试用<em>自动扣费</em>。</h1>
+<p class="sub">每天精选可领的 AI / 云服务免费额度与试用，标注是否绑卡、截止时间与领取入口；再帮你记录已领额度、试用到期和订阅续费，在过期和扣费前邮件提醒你。</p>
+<div class="cta">
+<a class="btn" href="#join">免费订阅每日精选</a>
+<a class="btn ghost" href="#today">看今日精选</a>
+</div>
+<p class="note">免费版每天公开 3 条。Pro 早鸟 US$19/年，验证期先登记意向，正式收款开通后再付款，不提前收费。</p>
+
+<section id="today">
+<h2>今日精选示例（2026-12-31 核查）</h2>
+<div class="grid">
+<article class="card"><span class="tag">免绑卡</span><h3>10 亿 Token 免费领</h3><p>新用户免费额度，免绑卡。适合先把模型跑起来再决定要不要付费。</p><p class="meta">来源社区帖 · 以官方页面为准 · <a href="https://www.nodeloc.com/t/125173" rel="noopener">查看原文</a></p></article>
+<article class="card"><span class="tag">免绑卡</span><h3>Tripo 首次建 API Key 送 2000 credits</h3><p>3D 生成工具的入门额度，首次创建 API Key 领取，玩 3D 的可以先薅一下。</p><p class="meta">来源社区帖 · 以官方页面为准 · <a href="https://www.nodeseek.com/post-1170634-1" rel="noopener">查看原文</a></p></article>
+<article class="card"><span class="tag warn">试用</span><h3>Databricks 28 天 Trial，最高 US$400 额度</h3><p>数据/AI 平台试用，不要求绑卡；建议用工作邮箱注册以获得完整权益。</p><p class="meta">官方试用活动 · 额度与资格以官方为准</p></article>
+</div>
+<p class="note">说明：精选只做信息整理与提醒，不保证一定能领到；领取前请看官方条款、地区与绑卡要求。过期条目会自动下架。</p>
+</section>
+
+<section>
+<h2>它帮你解决三件事</h2>
+<div class="grid">
+<div class="card"><h3>1. 发现</h3><p>不用天天刷社区。每天最多 10 条真精选，过滤网盘影视、二手交易和已过期帖子。</p></div>
+<div class="card"><h3>2. 记录</h3><p>额度、试用、订阅记在一个台账：金额、到期日、续费价、取消入口，不再靠脑子记。</p></div>
+<div class="card"><h3>3. 提醒</h3><p>到期前 7 / 3 / 1 天邮件提醒，试用转付费前单独提醒，先决定再扣费。</p></div>
+</div>
+</section>
+
+<section>
+<h2>免费试用到期计算器</h2>
+<div class="card">
+<label>工具名称<input id="toolName" type="text" placeholder="例如：某 AI 工具试用"></label>
+<label style="display:block;margin-top:12px">到期日期<input id="dueDate" type="date"></label>
+<div class="cta"><button class="btn" id="calcBtn" type="button">算还剩几天</button><button class="btn ghost" id="icsBtn" type="button">下载日历提醒 (.ics)</button></div>
+<p class="result" id="calcResult"></p>
+<p class="note">纯本地计算，不上传你的数据。Pro 版会自动邮件提醒，不用手动加日历。</p>
+</div>
+</section>
+
+<section>
+<h2>定价</h2>
+<div class="price">
+<div class="card"><h3>免费版</h3><div class="amount">US$0</div><ul><li>每天公开 3 条精选</li><li>到期计算器 + 日历提醒</li><li>邮箱订阅每日精选</li></ul></div>
+<div class="card hot"><h3>Pro 早鸟年卡</h3><div class="amount">US$19<small> / 年</small></div><ul><li>全部精选（每天最多 10 条）</li><li>领取步骤清单与避坑提示</li><li>额度/试用/订阅台账</li><li>到期与扣费前邮件提醒</li><li>历史搜索与 CSV 导出</li></ul><p class="note">正式价 US$29/年。验证期只登记意向，不提前收费。</p></div>
+</div>
+</section>
+
+<section id="join">
+<h2>加入验证名单</h2>
+<form class="card" id="joinForm">
+<label>邮箱<input id="email" type="email" required placeholder="you@example.com"></label>
+<label class="check"><input id="prepay" type="checkbox"> 如果 Pro 早鸟 US$19/年，我愿意预付开通（正式收款开通后通知我）</label>
+<button class="btn" type="submit">提交</button>
+<p class="note">提交后会打开你的邮件客户端发送一封确认邮件到我们邮箱，这样不用注册账号。邮箱只用于每日精选与上线通知，可随时退订。</p>
+<p class="result" id="joinResult"></p>
+</form>
+</section>
+
+<section>
+<h2>常见问题</h2>
+<div class="grid">
+<div class="card"><h3>额度保证能领到吗？</h3><p>不保证。活动规则、地区、账号资格都以官方为准；我们做的是精选、标注和提醒，帮你少错过、少踩坑。</p></div>
+<div class="card"><h3>为什么收费？</h3><p>免费信息到处都是，贵的是筛选和提醒。一年只要帮你避免一次误扣费或多领一笔额度，就值回票价。</p></div>
+<div class="card"><h3>什么时候上线？</h3><p>验证期 7 天：达到 50 个邮箱订阅或 5 人愿意预付，就进入开发；不达标就不硬做，已登记邮箱不会被收费。</p></div>
+</div>
+</section>
+
+<footer>CreditRadar Pro · 验证期页面 · 信息以各官方页面为准 · 联系：z541833048@gmail.com</footer>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+function daysLeft(){const v=$('dueDate').value;if(!v)return null;const today=new Date();today.setHours(0,0,0,0);const due=new Date(v+'T00:00:00');return Math.round((due-today)/86400000)}
+$('calcBtn').onclick=()=>{const d=daysLeft();$('calcResult').textContent=d===null?'先选到期日期':d<0?`已过期 ${-d} 天，赶紧检查有没有被扣费`:d===0?'今天到期，今天就决定续不续':`还剩 ${d} 天，建议提前 1 天决定取消或续费`};
+$('icsBtn').onclick=()=>{const v=$('dueDate').value;if(!v){$('calcResult').textContent='先选到期日期';return}const name=($('toolName').value||'试用/额度').replace(/[,;]/g,' ');const dt=v.replace(/-/g,'');const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//CreditRadar//ZH','BEGIN:VEVENT','UID:'+Date.now()+'@creditradar','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').split('.')[0]+'Z','DTSTART;VALUE=DATE:'+dt,'SUMMARY:'+name+' 到期，决定取消或续费','BEGIN:VALARM','TRIGGER:-P1D','ACTION:DISPLAY','DESCRIPTION:明天到期','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download='creditradar-reminder.ics';a.click();URL.revokeObjectURL(a.href)};
+$('joinForm').onsubmit=e=>{e.preventDefault();const email=$('email').value.trim();const pre=$('prepay').checked;const subject=encodeURIComponent(pre?'CreditRadar Pro 早鸟预付意向':'CreditRadar 每日精选订阅');const body=encodeURIComponent(`邮箱：${email}\n意向：${pre?'愿意预付 US$19/年早鸟价，正式收款开通后请通知我':'先订阅免费每日精选'}\n来源：落地页`);$('joinResult').textContent='正在打开邮件客户端，发送后即完成登记。';location.href=`mailto:z541833048@gmail.com?subject=${subject}&body=${body}`};
+</script>
+</body>
+</html>
